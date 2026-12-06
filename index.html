@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Import Money — Black Friday de lançamento: 50% OFF</title>
-<meta name="description" content="A Import Money chegou com preço de Black Friday: 50% OFF nos planos pagos. Notas de corretagem, carteira, proventos, cotações e Imposto de Renda em uma plataforma, no computador e no celular.">
+<title>Import Money — Sua carteira de ações organizada, com o Imposto de Renda pronto</title>
+<meta name="description" content="Importe suas notas de corretagem e acompanhe patrimônio, proventos e cotações, com o relatório do Imposto de Renda pronto. Comece grátis, no computador e no celular.">
 <!--
-  PÁGINA DE VENDAS — BLACK FRIDAY DO IMPORT MONEY
+  PÁGINA DE VENDAS DO IMPORT MONEY (com ou sem a Black Friday: CONFIG.blackFriday)
   Gerada por "Landing Page/_desenvolvimento/build.mjs" (não edite aqui: edite black-friday.html e o CONFIG do build.mjs).
   PÁGINA RÁPIDA (node build.mjs --rapida): servida sozinha em https://invest.importmoney.com/ (GitHub Pages, repo importmoney/invest), sem o Wix por fora.
   Botões de compra → checkout de cada plano (cartões; o preço é o cadastrado no plano do Wix) · topo/fim/rodapé rolam até os planos.
@@ -17,8 +17,8 @@
 <link rel="canonical" href="https://invest.importmoney.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://invest.importmoney.com/">
-<meta property="og:title" content="Import Money — Black Friday de lançamento: 50% OFF">
-<meta property="og:description" content="A Import Money chegou com preço de Black Friday: 50% OFF nos planos pagos. Notas de corretagem, carteira, proventos, cotações e Imposto de Renda em uma plataforma, no computador e no celular.">
+<meta property="og:title" content="Import Money — Sua carteira de ações organizada, com o Imposto de Renda pronto">
+<meta property="og:description" content="Importe suas notas de corretagem e acompanhe patrimônio, proventos e cotações, com o relatório do Imposto de Renda pronto. Comece grátis, no computador e no celular.">
 <meta property="og:image" content="https://invest.importmoney.com/compartilhar.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="628">
 <meta property="og:locale" content="pt_BR">
@@ -562,6 +562,13 @@
     .im-legal .sep{display:none}
   }
   /* ══ fim do rodapé global ════════════════════════════════ */
+  /* ── sem a Black Friday: o amarelo da promoção (--bf) vira o verde da marca ── */
+  :root{--bf:#2ec98e;--bf-dim:rgba(46,201,142,.12)}
+  .eyebrow{border-color:rgba(46,201,142,.35)}
+  .feat.feat-pro{border-color:rgba(46,201,142,.35);background:linear-gradient(180deg,rgba(46,201,142,.07),var(--surface))}
+  .plan.plan-top{background:linear-gradient(180deg,rgba(46,201,142,.08),var(--surface) 45%)}
+  .final-card{border-color:rgba(46,201,142,.35);background:linear-gradient(180deg,#08120d,var(--bg2))}
+  .final-card::before{background:radial-gradient(ellipse,rgba(46,201,142,.20),transparent 70%)}
 </style>
 
 <!-- medicao (build.mjs --rapida): Google Analytics + Google Ads; os arquivos chegam sem travar a página -->
@@ -602,9 +609,7 @@ gtag('config', 'AW-18515324069');
   </defs>
 </svg>
 
-<div class="bf-ribbon" role="note">
-  <span>Black Friday de lançamento</span> <span class="sep" aria-hidden="true">•</span> <span>50% OFF nos planos pagos</span> <span class="sep" aria-hidden="true">•</span> <span>Já disponível</span>
-</div>
+
 
 <main style="position:relative">
   <div class="bg-grid" aria-hidden="true"></div>
@@ -613,33 +618,24 @@ gtag('config', 'AW-18515324069');
   <section class="hero" aria-labelledby="t-hero">
     <div class="wrap hero-inner">
       <div>
-        <div class="eyebrow">Black Friday de lançamento <span class="tag-off">50% OFF</span></div>
-        <h1 id="t-hero">Sua carteira de ações organizada. <span class="hl">Pela metade do preço.</span></h1>
-        <p class="lead">A Import Money chegou com <b>preço de Black Friday</b>. Importe suas notas de corretagem e acompanhe <b>patrimônio, proventos e cotações</b>, com o <b>relatório do Imposto de Renda</b> pronto. No computador e no celular.</p>
+        <div class="eyebrow">Carteira de ações e Imposto de Renda <span class="tag-off tag-free">Comece grátis</span></div>
+        <h1 id="t-hero">Sua carteira de ações organizada. <span class="hl">Sem planilha.</span></h1>
+
+        <p class="lead"> Importe suas notas de corretagem e acompanhe <b>patrimônio, proventos e cotações</b>, com o <b>relatório do Imposto de Renda</b> pronto. No computador e no celular.</p>
         <div class="hero-cta">
-          <button type="button" class="btn btn-primary btn-lg" data-planos>Ver os planos com 50% OFF <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          <button type="button" class="btn btn-primary btn-lg" data-planos>Ver os planos <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
           <button type="button" class="btn btn-link btn-lg" data-ir-para="plataforma">Ver a plataforma por dentro <svg aria-hidden="true" style="transform:rotate(90deg)"><use href="#i-arrow"/></svg></button>
         </div>
-        <p class="hero-note">Escolha o plano e pague no checkout do site. <b>O valor com desconto aparece antes do pagamento.</b></p>
+        <p class="hero-note">Comece pelo <b>Plano Gratuito</b>, sem pagar nada. Os planos pagos liberam o Imposto de Renda e as notas sem limite.</p>
         <div class="cta-app ia-ancora">
           <button type="button" class="btn-app" data-instalar aria-haspopup="dialog" aria-controls="instalar-app" aria-expanded="false"><svg aria-hidden="true"><use href="#i-download"/></svg><span class="ia-rot">Instalar o app grátis</span></button>
           <small>no Android, no iPhone ou no computador</small>
-        </div>
-        <div class="cd" data-cd role="timer" aria-label="Contagem para o lançamento">
-          <span class="cd-label" data-cd-label>O lançamento começa em</span>
-          <div class="cd-boxes" aria-hidden="true">
-            <span class="cd-box"><b data-cd-d>--</b><small>dias</small></span>
-            <span class="cd-box"><b data-cd-h>--</b><small>horas</small></span>
-            <span class="cd-box"><b data-cd-m>--</b><small>min</small></span>
-            <span class="cd-box"><b data-cd-s>--</b><small>seg</small></span>
-          </div>
-          <span class="cd-live"><i aria-hidden="true"></i><span data-cd-live>Preço de Black Friday liberado</span></span>
         </div>
       </div>
 
       <div class="hero-visual">
         <div class="hv-stack">
-          <div class="sticker" aria-hidden="true"><b>50%</b><span>OFF</span><small>Black Friday</small></div>
+
           <div class="laptop">
             <div class="laptop-screen"><div class="shot s-d-dash" role="img" aria-label="Dashboard da Import Money no computador: patrimônio atual, valor investido, resultado, proventos e gráfico de performance"></div></div>
             <div class="laptop-base" aria-hidden="true"></div>
@@ -799,12 +795,13 @@ gtag('config', 'AW-18515324069');
   <section class="alt" aria-labelledby="t-como">
     <div class="wrap">
       <div class="sec-head">
-        <span class="kicker">Como assinar</span>
-        <h2 id="t-como">Três passos para entrar com <span class="hl">50% OFF</span></h2>
+        <span class="kicker">Como começar</span>
+        <h2 id="t-como">Três passos para <span class="hl">começar</span></h2>
+
       </div>
       <div class="steps">
-        <div class="step"><div class="num">1</div><h3>Escolha o seu plano</h3><p>Pro, Invest ou Mensal, todos com 50% OFF. O Pro inclui também o Import Finances. Ou comece pelo Gratuito, sem pagar.</p></div>
-        <div class="step"><div class="num">2</div><h3>Pague no checkout do site</h3><p>Entre com a sua conta (ou crie uma) e confira o valor com desconto antes de pagar.</p></div>
+        <div class="step"><div class="num">1</div><h3>Escolha o seu plano</h3><p>Comece pelo Gratuito, sem pagar, ou assine o Pro, o Invest ou o Mensal. O Pro inclui também o Import Finances.</p></div>
+        <div class="step"><div class="num">2</div><h3>Crie a sua conta</h3><p>Entre com a sua conta (ou crie uma). Nos planos pagos, o checkout mostra o valor antes de pagar.</p></div>
         <div class="step"><div class="num">3</div><h3>Importe suas notas</h3><p>Envie os PDFs das notas de corretagem e veja a sua carteira organizada em minutos.</p></div>
       </div>
     </div>
@@ -814,40 +811,38 @@ gtag('config', 'AW-18515324069');
   <section id="planos" aria-labelledby="t-planos">
     <div class="wrap">
       <div class="sec-head">
-        <span class="kicker">Preço de Black Friday</span>
-        <h2 id="t-planos">Todos os planos pagos com <span class="hl">50% OFF</span></h2>
+        <span class="kicker">Planos</span>
+        <h2 id="t-planos">Escolha o seu <span class="hl">plano</span></h2>
+
         <p>Os planos pagos liberam tudo: notas de corretagem sem limite, Imposto de Renda, Simulador AFEC e Painel de metas.</p>
       </div>
       <div class="plans">
         <div class="plan plan-top">
           <span class="plan-chip tag-off">Mais completo</span>
-          <div class="plan-head"><h3>Plano Pro</h3><span class="tag-off">−50%</span></div>
+          <div class="plan-head"><h3>Plano Pro</h3></div>
           <p class="plan-desc">Tudo da Import Money <b>e</b> o Import Finances, a plataforma de controle financeiro pessoal.</p>
-          <div class="price-old">de 12x R$ 34,90</div>
-          <div class="price"><span class="pre">12x</span><span class="val">R$ 17,45</span></div>
-          <div class="price-total">R$ 209,40 por 12 meses · <b>economia de R$ 209,40</b></div>
+          <div class="price"><span class="pre">12x</span><span class="val">R$ 34,90</span></div>
+          <div class="price-total">R$ 418,80 por 12 meses, em até 12x no cartão</div>
           <ul class="checks"><li>Notas de corretagem sem limite</li><li>Imposto de Renda, Simulador AFEC e Painel de metas</li><li>Import Finances incluído</li><li>12 meses de acesso</li></ul>
-          <a class="btn btn-primary btn-block" href="https://www.wixapis.com/ecom/v1/checkout-templates/8c58cece-bdfd-494c-8b4d-6f7bf292da5f/create-and-redirect-to-checkout?siteId=2bd5f8fe-88bc-4a4d-b1cc-b03c5f2d9f4a" data-cta="assinar" aria-label="Assinar o Plano Pro com 50% OFF">Assinar com 50% OFF</a>
+          <a class="btn btn-primary btn-block" href="https://www.wixapis.com/ecom/v1/checkout-templates/8c58cece-bdfd-494c-8b4d-6f7bf292da5f/create-and-redirect-to-checkout?siteId=2bd5f8fe-88bc-4a4d-b1cc-b03c5f2d9f4a" data-cta="assinar" aria-label="Assinar o Plano Pro">Assinar o Pro</a>
         </div>
         <div class="plan">
           
-          <div class="plan-head"><h3>Plano Invest</h3><span class="tag-off">−50%</span></div>
+          <div class="plan-head"><h3>Plano Invest</h3></div>
           <p class="plan-desc">Tudo da Import Money para cuidar da sua carteira (sem o Import Finances).</p>
-          <div class="price-old">de 12x R$ 24,90</div>
-          <div class="price"><span class="pre">12x</span><span class="val">R$ 12,45</span></div>
-          <div class="price-total">R$ 149,40 por 12 meses · <b>economia de R$ 149,40</b></div>
+          <div class="price"><span class="pre">12x</span><span class="val">R$ 24,90</span></div>
+          <div class="price-total">R$ 298,80 por 12 meses, em até 12x no cartão</div>
           <ul class="checks"><li>Notas de corretagem sem limite</li><li>Imposto de Renda, Simulador AFEC e Painel de metas</li><li>Proventos, posições e cotações</li><li>12 meses de acesso</li></ul>
-          <a class="btn btn-ghost btn-block" href="https://www.wixapis.com/ecom/v1/checkout-templates/4d6c422b-23a0-4390-a9bd-a4e783aef843/create-and-redirect-to-checkout?siteId=2bd5f8fe-88bc-4a4d-b1cc-b03c5f2d9f4a" data-cta="assinar" aria-label="Assinar o Plano Invest com 50% OFF">Assinar com 50% OFF</a>
+          <a class="btn btn-ghost btn-block" href="https://www.wixapis.com/ecom/v1/checkout-templates/4d6c422b-23a0-4390-a9bd-a4e783aef843/create-and-redirect-to-checkout?siteId=2bd5f8fe-88bc-4a4d-b1cc-b03c5f2d9f4a" data-cta="assinar" aria-label="Assinar o Plano Invest">Assinar o Invest</a>
         </div>
         <div class="plan">
           
-          <div class="plan-head"><h3>Plano Mensal</h3><span class="tag-off">−50%</span></div>
+          <div class="plan-head"><h3>Plano Mensal</h3></div>
           <p class="plan-desc">Tudo da Import Money, pagando mês a mês.</p>
-          <div class="price-old">de R$ 39,90/mês</div>
-          <div class="price"><span class="val">R$ 19,95</span><span class="suf">/mês</span></div>
-          <div class="price-total">Economia de <b>R$ 19,95</b> por mês</div>
+          <div class="price"><span class="val">R$ 39,90</span><span class="suf">/mês</span></div>
+          <div class="price-total">Pagamento único por 1 mês de acesso</div>
           <ul class="checks"><li>Notas de corretagem sem limite</li><li>Imposto de Renda, Simulador AFEC e Painel de metas</li><li>Proventos, posições e cotações</li><li>Pague mês a mês</li></ul>
-          <a class="btn btn-ghost btn-block" href="https://www.wixapis.com/ecom/v1/checkout-templates/3fdb7686-7e4a-4815-9435-8f7385cbcfe9/create-and-redirect-to-checkout?siteId=2bd5f8fe-88bc-4a4d-b1cc-b03c5f2d9f4a" data-cta="assinar" aria-label="Assinar o Plano Mensal com 50% OFF">Assinar com 50% OFF</a>
+          <a class="btn btn-ghost btn-block" href="https://www.wixapis.com/ecom/v1/checkout-templates/3fdb7686-7e4a-4815-9435-8f7385cbcfe9/create-and-redirect-to-checkout?siteId=2bd5f8fe-88bc-4a4d-b1cc-b03c5f2d9f4a" data-cta="assinar" aria-label="Assinar o Plano Mensal">Assinar o Mensal</a>
         </div>
       </div>
       <div class="plan plan-free">
@@ -877,7 +872,7 @@ gtag('config', 'AW-18515324069');
         <h2 id="t-duvidas">Perguntas e respostas</h2>
       </div>
       <div class="faq">
-        <div class="faq-item"><h3>Como eu garanto o preço de Black Friday?</h3><p>Escolha o plano na parte de preços e clique em <b>Assinar com 50% OFF</b>. O checkout já mostra o valor com o desconto antes do pagamento.</p></div>
+        <div class="faq-item"><h3>Como eu assino?</h3><p>Escolha o plano na parte de preços e clique em <b>Assinar</b>. O checkout mostra o valor e as formas de pagamento antes de pagar; o Pro e o Invest podem ser parcelados em até 12x no cartão.</p></div>
         <div class="faq-item"><h3>Funciona no celular?</h3><p>Sim. A plataforma abre no navegador do celular, do tablet ou do computador, e a tela se ajusta a cada aparelho. É a mesma conta e são os mesmos dados em todos.</p></div>
         <div class="faq-item"><h3>Preciso instalar alguma coisa?</h3><p>Não. Basta entrar no site com a sua conta. Seus dados ficam salvos na nuvem, na sua conta Import Money.</p></div>
         <div class="faq-item"><h3>Quais notas de corretagem ela lê?</h3><p>Notas em PDF no padrão das corretoras brasileiras, como XP, Clear, Rico, BTG, Inter e Nubank. Você também pode importar um CSV ou lançar as operações à mão.</p></div>
@@ -893,20 +888,11 @@ gtag('config', 'AW-18515324069');
   <section aria-labelledby="t-final" style="padding-top:24px">
     <div class="wrap">
       <div class="final-card">
-        <span class="tag-off">Black Friday · 50% OFF</span>
-        <h2 id="t-final">A Black Friday da Import Money está no ar</h2>
-        <p>Assine agora com preço de lançamento e comece a organizar a sua carteira de investimentos pagando a metade.</p>
-        <div class="cd" data-cd role="timer" aria-label="Contagem para o lançamento">
-          <span class="cd-label" data-cd-label>O lançamento começa em</span>
-          <div class="cd-boxes" aria-hidden="true">
-            <span class="cd-box"><b data-cd-d>--</b><small>dias</small></span>
-            <span class="cd-box"><b data-cd-h>--</b><small>horas</small></span>
-            <span class="cd-box"><b data-cd-m>--</b><small>min</small></span>
-            <span class="cd-box"><b data-cd-s>--</b><small>seg</small></span>
-          </div>
-          <span class="cd-live"><i aria-hidden="true"></i><span data-cd-live>Preço de Black Friday liberado</span></span>
-        </div>
-        <button type="button" class="btn btn-primary btn-lg" data-planos>Ver os planos com 50% OFF <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        <span class="tag-off tag-free">Comece grátis</span>
+        <h2 id="t-final">Organize a sua carteira hoje</h2>
+        <p>Comece pelo Plano Gratuito ou escolha um plano pago e tenha o relatório do Imposto de Renda pronto, sem planilha.</p>
+
+        <button type="button" class="btn btn-primary btn-lg" data-planos>Ver os planos <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
       </div>
     </div>
   </section>
@@ -916,10 +902,10 @@ gtag('config', 'AW-18515324069');
 </div>
 </main>
 <div class="plan-pop" id="plan-pop" role="dialog" aria-label="Escolha o seu plano" hidden>
-  <div class="plan-pop-head"><b>Escolha o seu plano · 50% OFF</b><button type="button" class="plan-pop-x" aria-label="Fechar">×</button></div>
-  <a href="https://www.wixapis.com/ecom/v1/checkout-templates/8c58cece-bdfd-494c-8b4d-6f7bf292da5f/create-and-redirect-to-checkout?siteId=2bd5f8fe-88bc-4a4d-b1cc-b03c5f2d9f4a" data-cta="assinar"><div><b>Plano Pro</b><span>Import Money + Import Finances</span></div><em>12x R$ 17,45</em></a>
-  <a href="https://www.wixapis.com/ecom/v1/checkout-templates/4d6c422b-23a0-4390-a9bd-a4e783aef843/create-and-redirect-to-checkout?siteId=2bd5f8fe-88bc-4a4d-b1cc-b03c5f2d9f4a" data-cta="assinar"><div><b>Plano Invest</b><span>Import Money por 12 meses</span></div><em>12x R$ 12,45</em></a>
-  <a href="https://www.wixapis.com/ecom/v1/checkout-templates/3fdb7686-7e4a-4815-9435-8f7385cbcfe9/create-and-redirect-to-checkout?siteId=2bd5f8fe-88bc-4a4d-b1cc-b03c5f2d9f4a" data-cta="assinar"><div><b>Plano Mensal</b><span>Import Money, mês a mês</span></div><em>R$ 19,95/mês</em></a>
+  <div class="plan-pop-head"><b>Escolha o seu plano</b><button type="button" class="plan-pop-x" aria-label="Fechar">×</button></div>
+  <a href="https://www.wixapis.com/ecom/v1/checkout-templates/8c58cece-bdfd-494c-8b4d-6f7bf292da5f/create-and-redirect-to-checkout?siteId=2bd5f8fe-88bc-4a4d-b1cc-b03c5f2d9f4a" data-cta="assinar"><div><b>Plano Pro</b><span>Import Money + Import Finances</span></div><em>12x R$ 34,90</em></a>
+  <a href="https://www.wixapis.com/ecom/v1/checkout-templates/4d6c422b-23a0-4390-a9bd-a4e783aef843/create-and-redirect-to-checkout?siteId=2bd5f8fe-88bc-4a4d-b1cc-b03c5f2d9f4a" data-cta="assinar"><div><b>Plano Invest</b><span>Import Money por 12 meses</span></div><em>12x R$ 24,90</em></a>
+  <a href="https://www.wixapis.com/ecom/v1/checkout-templates/3fdb7686-7e4a-4815-9435-8f7385cbcfe9/create-and-redirect-to-checkout?siteId=2bd5f8fe-88bc-4a4d-b1cc-b03c5f2d9f4a" data-cta="assinar"><div><b>Plano Mensal</b><span>Import Money, mês a mês</span></div><em>R$ 39,90/mês</em></a>
   <a href="https://www.importmoney.com/carteira-de-a%C3%A7%C3%B5es" data-cta="gratis"><div><b>Plano Gratuito</b><span>Até 4 notas de corretagem por mês</span></div><em>Grátis</em></a>
 </div>
 
@@ -928,7 +914,7 @@ gtag('config', 'AW-18515324069');
   <div class="im-f-wrap">
     <div class="im-f-top">
       <div class="im-f-cta">
-        <button type="button" class="im-cta" data-planos><span class="im-dot"></span> Ver planos · 50% OFF</button>
+        <button type="button" class="im-cta" data-planos><span class="im-dot"></span> Ver os planos</button>
       </div>
       <div class="im-f-brand">
         <a class="im-brand" href="https://www.importmoney.com/landing-page" aria-label="Import Money — página inicial">
@@ -944,7 +930,7 @@ gtag('config', 'AW-18515324069');
       <div class="im-f-links">
         <div class="im-f-title">Import Money</div>
         <ul class="im-f-list">
-          <li><a href="https://www.importmoney.com/landing-page">Plataforma <span class="im-soon">50% OFF</span></a></li>
+          <li><a href="https://www.importmoney.com/landing-page">Plataforma</a></li>
           <li><a href="https://www.importmoney.com/import-news">Import News</a></li>
           <li><a href="https://www.importmoney.com/calculadoras">Calculadoras financeiras</a></li>
           <li><a href="https://www.importmoney.com/import-finances-pagina-de-vendas">Import Finances</a></li>
